@@ -1,5 +1,5 @@
 {"source":"EPA CyAN per-lake pixel counts (about 300 m pixels)","note":"Each lake: [day, level, day, level, ...]. day = days since 1970-01-01 (a satellite image day); level = EPA's satellite level (0-253) that at least 5% of the pixels the satellite saw reached; 0 = below detection. cells/mL = 10^(0.012 x level - 4.2) x 100,000,000. Days with no usable look are left out. Last 120 days.","lakes":{
-"184212":[20752,117,20753,113],
+"184212":[20752,117,20753,113,20782,0],
 "237783":[20741,125,20757,0,20771,0,20777,107],
 "425322":[20753,0,20756,0,20775,0,20776,0,20781,0],
 "666276":[20738,0,20749,0,20753,0,20756,0,20761,0,20776,0,20782,0],
