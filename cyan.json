@@ -1,6 +1,6 @@
 {
   "source": "EPA CyAN (Cyanobacteria Assessment Network), satellite estimate",
-  "updatedAt": "2026-12-08T02:01:12+00:00",
+  "updatedAt": "2026-12-08T18:25:48+00:00",
   "points": [
     {
       "id": "north",
@@ -9,15 +9,15 @@
       "lat": 35.81,
       "lng": -78.99,
       "status": "ok",
-      "imageDate": "2026-12-05",
-      "newestImageDate": "2026-12-05",
-      "cellsPerMl": 619441,
-      "maxCellsPerMl": 772681,
-      "validPixels": 6,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-07",
+      "newestImageDate": "2026-12-07",
+      "cellsPerMl": 319154,
+      "maxCellsPerMl": 483059,
+      "validPixels": 5,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-03",
-      "previousCellsPerMl": 398107
+      "previousDate": "2026-12-05",
+      "previousCellsPerMl": 619441
     },
     {
       "id": "crosswinds",
@@ -43,15 +43,15 @@
       "lat": 35.745,
       "lng": -79.03,
       "status": "ok",
-      "imageDate": "2026-12-05",
-      "newestImageDate": "2026-12-05",
-      "cellsPerMl": 270396,
-      "maxCellsPerMl": 356451,
-      "validPixels": 6,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-07",
+      "newestImageDate": "2026-12-07",
+      "cellsPerMl": 147231,
+      "maxCellsPerMl": 188799,
+      "validPixels": 5,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-03",
-      "previousCellsPerMl": 216770
+      "previousDate": "2026-12-05",
+      "previousCellsPerMl": 270396
     },
     {
       "id": "white-oak",
@@ -94,15 +94,15 @@
       "lat": 35.727,
       "lng": -79.027,
       "status": "ok",
-      "imageDate": "2026-12-05",
-      "newestImageDate": "2026-12-05",
-      "cellsPerMl": 222844,
-      "maxCellsPerMl": 346737,
+      "imageDate": "2026-12-07",
+      "newestImageDate": "2026-12-07",
+      "cellsPerMl": 135519,
+      "maxCellsPerMl": 135519,
       "validPixels": 6,
-      "frequency": "Weekly",
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-03",
-      "previousCellsPerMl": 173780
+      "previousDate": "2026-12-05",
+      "previousCellsPerMl": 222844
     },
     {
       "id": "poplar-point",
@@ -145,15 +145,15 @@
       "lat": 35.703,
       "lng": -79.042,
       "status": "ok",
-      "imageDate": "2026-12-05",
-      "newestImageDate": "2026-12-05",
-      "cellsPerMl": 310456,
-      "maxCellsPerMl": 310456,
-      "validPixels": 6,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-07",
+      "newestImageDate": "2026-12-07",
+      "cellsPerMl": 12942,
+      "maxCellsPerMl": 210863,
+      "validPixels": 4,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-03",
-      "previousCellsPerMl": 128233
+      "previousDate": "2026-12-05",
+      "previousCellsPerMl": 310456
     },
     {
       "id": "new-hope-overlook",
@@ -162,15 +162,15 @@
       "lat": 35.697,
       "lng": -79.038,
       "status": "ok",
-      "imageDate": "2026-12-05",
-      "newestImageDate": "2026-12-05",
-      "cellsPerMl": 301995,
-      "maxCellsPerMl": 328095,
+      "imageDate": "2026-12-07",
+      "newestImageDate": "2026-12-07",
+      "cellsPerMl": 235505,
+      "maxCellsPerMl": 319154,
       "validPixels": 8,
-      "frequency": "Weekly",
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-03",
-      "previousCellsPerMl": 143219
+      "previousDate": "2026-12-05",
+      "previousCellsPerMl": 301995
     }
   ]
 }
