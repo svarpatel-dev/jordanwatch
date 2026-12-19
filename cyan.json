@@ -1,6 +1,6 @@
 {
   "source": "EPA CyAN (Cyanobacteria Assessment Network), satellite estimate",
-  "updatedAt": "2026-12-19T05:12:06+00:00",
+  "updatedAt": "2026-12-19T12:06:50+00:00",
   "points": [
     {
       "id": "north",
@@ -9,15 +9,15 @@
       "lat": 35.81,
       "lng": -78.99,
       "status": "ok",
-      "imageDate": "2026-12-17",
-      "newestImageDate": "2026-12-17",
-      "cellsPerMl": 102802,
-      "maxCellsPerMl": 554626,
-      "validPixels": 6,
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 89536,
+      "maxCellsPerMl": 89536,
+      "validPixels": 1,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-12",
-      "previousCellsPerMl": 319154
+      "previousDate": "2026-12-17",
+      "previousCellsPerMl": 102802
     },
     {
       "id": "crosswinds",
@@ -26,15 +26,15 @@
       "lat": 35.748,
       "lng": -79.015,
       "status": "ok",
-      "imageDate": "2026-12-17",
-      "newestImageDate": "2026-12-17",
-      "cellsPerMl": 210863,
-      "maxCellsPerMl": 210863,
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 178649,
+      "maxCellsPerMl": 183654,
       "validPixels": 4,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-12",
-      "previousCellsPerMl": 169044
+      "previousDate": "2026-12-17",
+      "previousCellsPerMl": 210863
     },
     {
       "id": "parkers-creek",
@@ -60,15 +60,15 @@
       "lat": 35.742,
       "lng": -79.024,
       "status": "ok",
-      "imageDate": "2026-12-12",
-      "newestImageDate": "2026-12-12",
-      "cellsPerMl": 255859,
-      "maxCellsPerMl": 319154,
-      "validPixels": 9,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 210863,
+      "maxCellsPerMl": 210863,
+      "validPixels": 6,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-05",
-      "previousCellsPerMl": 277971
+      "previousDate": "2026-12-12",
+      "previousCellsPerMl": 255859
     },
     {
       "id": "intake",
@@ -77,15 +77,15 @@
       "lat": 35.739,
       "lng": -79.027,
       "status": "ok",
-      "imageDate": "2026-12-17",
-      "newestImageDate": "2026-12-17",
-      "cellsPerMl": 32211,
-      "maxCellsPerMl": 205116,
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 75858,
+      "maxCellsPerMl": 210863,
       "validPixels": 3,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-12",
-      "previousCellsPerMl": 159956
+      "previousDate": "2026-12-17",
+      "previousCellsPerMl": 32211
     },
     {
       "id": "seaforth",
@@ -111,15 +111,15 @@
       "lat": 35.722,
       "lng": -79.027,
       "status": "ok",
-      "imageDate": "2026-12-17",
-      "newestImageDate": "2026-12-17",
-      "cellsPerMl": 7244,
-      "maxCellsPerMl": 194089,
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 199526,
+      "maxCellsPerMl": 216770,
       "validPixels": 6,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-12",
-      "previousCellsPerMl": 301995
+      "previousDate": "2026-12-17",
+      "previousCellsPerMl": 7244
     },
     {
       "id": "ebenezer-church",
@@ -128,15 +128,15 @@
       "lat": 35.707,
       "lng": -79.032,
       "status": "ok",
-      "imageDate": "2026-12-12",
-      "newestImageDate": "2026-12-12",
-      "cellsPerMl": 376704,
-      "maxCellsPerMl": 376704,
-      "validPixels": 4,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 100000,
+      "maxCellsPerMl": 100000,
+      "validPixels": 3,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-05",
-      "previousCellsPerMl": 366438
+      "previousDate": "2026-12-12",
+      "previousCellsPerMl": 376704
     },
     {
       "id": "vista-point",
@@ -162,15 +162,15 @@
       "lat": 35.697,
       "lng": -79.038,
       "status": "ok",
-      "imageDate": "2026-12-17",
-      "newestImageDate": "2026-12-17",
-      "cellsPerMl": 124738,
-      "maxCellsPerMl": 164437,
-      "validPixels": 7,
+      "imageDate": "2026-12-18",
+      "newestImageDate": "2026-12-18",
+      "cellsPerMl": 42462,
+      "maxCellsPerMl": 248886,
+      "validPixels": 5,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-12",
-      "previousCellsPerMl": 366438
+      "previousDate": "2026-12-17",
+      "previousCellsPerMl": 124738
     }
   ]
 }
