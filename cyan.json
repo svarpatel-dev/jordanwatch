@@ -1,6 +1,6 @@
 {
   "source": "EPA CyAN (Cyanobacteria Assessment Network), satellite estimate",
-  "updatedAt": "2026-12-31T06:21:14+00:00",
+  "updatedAt": "2026-12-31T19:50:54+00:00",
   "points": [
     {
       "id": "north",
@@ -9,15 +9,15 @@
       "lat": 35.81,
       "lng": -78.99,
       "status": "ok",
-      "imageDate": "2026-12-26",
-      "newestImageDate": "2026-12-26",
-      "cellsPerMl": 420727,
-      "maxCellsPerMl": 420727,
-      "validPixels": 6,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-30",
+      "newestImageDate": "2026-12-30",
+      "cellsPerMl": 51523,
+      "maxCellsPerMl": 124738,
+      "validPixels": 2,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-19",
-      "previousCellsPerMl": 102802
+      "previousDate": "2026-12-26",
+      "previousCellsPerMl": 420727
     },
     {
       "id": "crosswinds",
@@ -26,15 +26,15 @@
       "lat": 35.748,
       "lng": -79.015,
       "status": "ok",
-      "imageDate": "2026-12-28",
-      "newestImageDate": "2026-12-28",
-      "cellsPerMl": 71779,
-      "maxCellsPerMl": 147231,
+      "imageDate": "2026-12-30",
+      "newestImageDate": "2026-12-30",
+      "cellsPerMl": 10375,
+      "maxCellsPerMl": 216770,
       "validPixels": 5,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-26",
-      "previousCellsPerMl": 73790
+      "previousDate": "2026-12-28",
+      "previousCellsPerMl": 71779
     },
     {
       "id": "parkers-creek",
@@ -43,15 +43,15 @@
       "lat": 35.745,
       "lng": -79.03,
       "status": "ok",
-      "imageDate": "2026-12-28",
-      "newestImageDate": "2026-12-28",
-      "cellsPerMl": 73790,
-      "maxCellsPerMl": 102802,
-      "validPixels": 5,
+      "imageDate": "2026-12-30",
+      "newestImageDate": "2026-12-30",
+      "cellsPerMl": 102802,
+      "maxCellsPerMl": 143219,
+      "validPixels": 6,
       "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-26",
-      "previousCellsPerMl": 216770
+      "previousDate": "2026-12-28",
+      "previousCellsPerMl": 73790
     },
     {
       "id": "white-oak",
@@ -60,15 +60,15 @@
       "lat": 35.742,
       "lng": -79.024,
       "status": "ok",
-      "imageDate": "2026-12-26",
-      "newestImageDate": "2026-12-26",
+      "imageDate": "2026-12-30",
+      "newestImageDate": "2026-12-30",
       "cellsPerMl": 87096,
-      "maxCellsPerMl": 216770,
-      "validPixels": 9,
-      "frequency": "Weekly",
+      "maxCellsPerMl": 102802,
+      "validPixels": 7,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-19",
-      "previousCellsPerMl": 159956
+      "previousDate": "2026-12-26",
+      "previousCellsPerMl": 87096
     },
     {
       "id": "intake",
@@ -77,15 +77,15 @@
       "lat": 35.739,
       "lng": -79.027,
       "status": "ok",
-      "imageDate": "2026-12-26",
-      "newestImageDate": "2026-12-26",
-      "cellsPerMl": 173780,
-      "maxCellsPerMl": 216770,
-      "validPixels": 6,
-      "frequency": "Weekly",
+      "imageDate": "2026-12-30",
+      "newestImageDate": "2026-12-30",
+      "cellsPerMl": 75858,
+      "maxCellsPerMl": 87096,
+      "validPixels": 4,
+      "frequency": "Daily",
       "belowDetection": false,
-      "previousDate": "2026-12-19",
-      "previousCellsPerMl": 60814
+      "previousDate": "2026-12-26",
+      "previousCellsPerMl": 173780
     },
     {
       "id": "seaforth",
